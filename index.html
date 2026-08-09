@@ -1,0 +1,544 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Luminexa — The Curated Marketplace for Digital Creators</title>
+<meta name="description" content="Luminexa is a curated NFT marketplace connecting digital artists, collectors and crypto enthusiasts. Mint, list, and sell verified digital art, photography, music and 3D drops.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>💠</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;800;900&family=Rajdhani:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+<header class="site-header" id="top">
+  <div class="container header-inner">
+    <a href="#top" class="logo" aria-label="Luminexa home">
+      <span class="logo-mark" aria-hidden="true"></span>
+      <span class="logo-text">LUMINEXA</span>
+    </a>
+
+    <nav class="main-nav" id="main-nav" aria-label="Primary">
+      <a href="#drops">Drops</a>
+      <a href="#how-it-works">How it works</a>
+      <a href="#categories">Categories</a>
+      <a href="#roadmap">Roadmap</a>
+      <a href="#apply">Sell on Luminexa</a>
+      <a href="#faq">FAQ</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <div class="header-actions">
+      <button class="btn btn-connect" id="connectWalletBtn" type="button">
+        <span class="dot" aria-hidden="true"></span>Connect Wallet
+      </button>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="main-nav">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main>
+
+  <section class="hero" id="hero">
+    <div class="hero-glow hero-glow-magenta" aria-hidden="true"></div>
+    <div class="hero-glow hero-glow-cyan" aria-hidden="true"></div>
+    <div class="container hero-grid">
+      <div class="hero-copy">
+        <p class="eyebrow">CURATED · VERIFIED · GLOBAL SINCE 2021</p>
+        <h1 class="hero-title">MARKETPLACE<br><span class="text-gradient">FOR CREATORS</span></h1>
+        <p class="hero-desc">Luminexa connects digital artists, collectors and crypto enthusiasts on one curated marketplace. Every drop is hand-reviewed, every creator is verified, every sale is authenticity-guaranteed — no bots, no rug pulls, no noise.</p>
+        <div class="hero-cta-row">
+          <a href="#drops" class="btn btn-primary">Explore Drops</a>
+          <a href="#apply" class="btn btn-outline">Create NFT <span aria-hidden="true">→</span></a>
+        </div>
+
+        <div class="stat-badges">
+          <div class="stat-badge">
+            <span class="stat-num">50,000+</span>
+            <span class="stat-label">Verified Creators</span>
+          </div>
+          <div class="stat-badge">
+            <span class="stat-num">5,200+</span>
+            <span class="stat-label">NFTs Stored On‑Chain</span>
+          </div>
+          <div class="stat-badge">
+            <span class="stat-num">$2.1M+</span>
+            <span class="stat-label">Trading Volume</span>
+          </div>
+          <div class="stat-badge">
+            <span class="stat-num">100%</span>
+            <span class="stat-label">Authenticity Guaranteed</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-panel">
+        <div class="bid-card" id="bidCard">
+          <div class="bid-card-head">
+            <span class="pulse-dot" aria-hidden="true"></span>
+            <span>TODAY'S HIGHEST BID</span>
+          </div>
+          <div class="bid-artwork" aria-hidden="true">
+            <div class="artwork-gradient artwork-1"></div>
+          </div>
+          <div class="bid-meta">
+            <p class="bid-title">"Chromatic Requiem #07"</p>
+            <p class="bid-artist">by Vera Solenne</p>
+          </div>
+          <div class="bid-price-row">
+            <div class="bid-price">
+              <span class="bid-eth">14.80 ETH</span>
+              <span class="bid-usd">≈ $48,230</span>
+            </div>
+            <div class="bid-countdown">
+              <span class="countdown-label">Ends in</span>
+              <span class="countdown-timer" id="heroCountdown" aria-live="polite">--:--:--</span>
+            </div>
+          </div>
+          <button class="btn btn-primary btn-block" id="heroBidBtn" type="button">Place a Bid</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="marquee" aria-hidden="true">
+    <div class="marquee-track">
+      <span>DIGITAL ART</span><span>PHOTOGRAPHY</span><span>GENERATIVE</span><span>MUSIC</span><span>3D &amp; MOTION</span><span>1/1 EDITIONS</span>
+      <span>DIGITAL ART</span><span>PHOTOGRAPHY</span><span>GENERATIVE</span><span>MUSIC</span><span>3D &amp; MOTION</span><span>1/1 EDITIONS</span>
+    </div>
+  </section>
+
+  <section class="section drops" id="drops">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow">TRENDING NOW</p>
+        <h2 class="section-title">Featured Drops</h2>
+        <p class="section-desc">A hand-picked selection of the marketplace's most active listings this week — curated by the Luminexa editorial team, not an algorithm.</p>
+      </div>
+
+      <div class="drop-grid">
+        <article class="drop-card">
+          <div class="artwork-gradient artwork-1" role="img" aria-label="Abstract magenta and violet gradient artwork, Chromatic Requiem number 7"></div>
+          <div class="drop-body">
+            <div class="drop-top">
+              <span class="badge badge-live">LIVE AUCTION</span>
+              <span class="drop-cat">Digital Art</span>
+            </div>
+            <h3 class="drop-title">Chromatic Requiem #07</h3>
+            <p class="drop-artist">Vera Solenne</p>
+            <div class="drop-price-row">
+              <div>
+                <span class="price-label">Current bid</span>
+                <span class="price-eth">14.80 ETH</span>
+              </div>
+              <span class="price-usd">$48,230</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="drop-card">
+          <div class="artwork-gradient artwork-2" role="img" aria-label="Cyan geometric portal artwork, Glass Horizon"></div>
+          <div class="drop-body">
+            <div class="drop-top">
+              <span class="badge badge-new">NEW</span>
+              <span class="drop-cat">3D</span>
+            </div>
+            <h3 class="drop-title">Glass Horizon</h3>
+            <p class="drop-artist">Kaito Render</p>
+            <div class="drop-price-row">
+              <div>
+                <span class="price-label">Buy now</span>
+                <span class="price-eth">3.20 ETH</span>
+              </div>
+              <span class="price-usd">$10,432</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="drop-card">
+          <div class="artwork-gradient artwork-3" role="img" aria-label="Deep magenta and black portrait study, Neon Saints series"></div>
+          <div class="drop-body">
+            <div class="drop-top">
+              <span class="badge badge-live">LIVE AUCTION</span>
+              <span class="drop-cat">Photography</span>
+            </div>
+            <h3 class="drop-title">Neon Saints, Study II</h3>
+            <p class="drop-artist">Idris Wren</p>
+            <div class="drop-price-row">
+              <div>
+                <span class="price-label">Current bid</span>
+                <span class="price-eth">6.45 ETH</span>
+              </div>
+              <span class="price-usd">$21,038</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="drop-card">
+          <div class="artwork-gradient artwork-4" role="img" aria-label="Teal and pink waveform pattern, Frequencies of Us"></div>
+          <div class="drop-body">
+            <div class="drop-top">
+              <span class="badge badge-new">NEW</span>
+              <span class="drop-cat">Music</span>
+            </div>
+            <h3 class="drop-title">Frequencies of Us, Vol. 1</h3>
+            <p class="drop-artist">Nadia Volt</p>
+            <div class="drop-price-row">
+              <div>
+                <span class="price-label">Buy now</span>
+                <span class="price-eth">1.85 ETH</span>
+              </div>
+              <span class="price-usd">$6,034</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="drop-card">
+          <div class="artwork-gradient artwork-5" role="img" aria-label="Fractured mirror pattern in cyan and violet, Mirrorfield"></div>
+          <div class="drop-body">
+            <div class="drop-top">
+              <span class="badge badge-hot">ENDING SOON</span>
+              <span class="drop-cat">Generative</span>
+            </div>
+            <h3 class="drop-title">Mirrorfield #114</h3>
+            <p class="drop-artist">Otis Marrow</p>
+            <div class="drop-price-row">
+              <div>
+                <span class="price-label">Current bid</span>
+                <span class="price-eth">9.10 ETH</span>
+              </div>
+              <span class="price-usd">$29,687</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="drop-card">
+          <div class="artwork-gradient artwork-6" role="img" aria-label="Warm magenta sunset gradient over dark grid, Lower Sun District"></div>
+          <div class="drop-body">
+            <div class="drop-top">
+              <span class="badge badge-new">NEW</span>
+              <span class="drop-cat">Digital Art</span>
+            </div>
+            <h3 class="drop-title">Lower Sun District</h3>
+            <p class="drop-artist">Priya Ashwind</p>
+            <div class="drop-price-row">
+              <div>
+                <span class="price-label">Buy now</span>
+                <span class="price-eth">2.40 ETH</span>
+              </div>
+              <span class="price-usd">$7,826</span>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section how-it-works" id="how-it-works">
+    <div class="ring-decoration ring-magenta" aria-hidden="true"></div>
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow">THE PROCESS</p>
+        <h2 class="section-title">How Luminexa Works</h2>
+        <p class="section-desc">From blank canvas to sold-out drop in four verified steps. No gas-fee surprises, no hidden middlemen.</p>
+      </div>
+
+      <ol class="steps-grid">
+        <li class="step-card">
+          <span class="step-num">01</span>
+          <h3>Create &amp; Mint</h3>
+          <p>Upload your work — art, photography, music or 3D — and mint it as a verified NFT on-chain. We check provenance before anything goes live.</p>
+        </li>
+        <li class="step-card">
+          <span class="step-num">02</span>
+          <h3>List</h3>
+          <p>Choose a fixed price or open it up as a timed auction. Set royalties for every resale, so you keep earning long after the first sale.</p>
+        </li>
+        <li class="step-card">
+          <span class="step-num">03</span>
+          <h3>Get Discovered</h3>
+          <p>Our editorial team surfaces standout drops on the homepage and in category feeds — real curation, not a pay-to-boost algorithm.</p>
+        </li>
+        <li class="step-card">
+          <span class="step-num">04</span>
+          <h3>Sell &amp; Auction</h3>
+          <p>Collectors bid or buy instantly. Funds settle directly to your connected wallet with full transaction history on the blockchain.</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="section categories" id="categories">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow">BROWSE</p>
+        <h2 class="section-title">Explore by Category</h2>
+      </div>
+
+      <div class="category-grid">
+        <a href="#drops" class="category-card cat-art">
+          <span class="category-icon" aria-hidden="true">◆</span>
+          <h3>Art</h3>
+          <p>1,940 items</p>
+        </a>
+        <a href="#drops" class="category-card cat-photo">
+          <span class="category-icon" aria-hidden="true">◈</span>
+          <h3>Photography</h3>
+          <p>860 items</p>
+        </a>
+        <a href="#drops" class="category-card cat-music">
+          <span class="category-icon" aria-hidden="true">◇</span>
+          <h3>Music</h3>
+          <p>710 items</p>
+        </a>
+        <a href="#drops" class="category-card cat-3d">
+          <span class="category-icon" aria-hidden="true">◉</span>
+          <h3>3D</h3>
+          <p>1,290 items</p>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section stats-band" id="stats">
+    <div class="ring-decoration ring-cyan" aria-hidden="true"></div>
+    <div class="container stats-band-inner">
+      <div class="stat-block">
+        <span class="stat-block-num text-gradient-cyan">50,000+</span>
+        <span class="stat-block-label">Creators worldwide</span>
+      </div>
+      <div class="stat-block">
+        <span class="stat-block-num text-gradient">5,200+</span>
+        <span class="stat-block-label">NFTs stored on-chain</span>
+      </div>
+      <div class="stat-block">
+        <span class="stat-block-num text-gradient-cyan">$2.1M+</span>
+        <span class="stat-block-label">Total trading volume</span>
+      </div>
+      <div class="stat-block">
+        <span class="stat-block-num text-gradient">100%</span>
+        <span class="stat-block-label">Authenticity guaranteed</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="section roadmap" id="roadmap">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow">WHAT'S NEXT</p>
+        <h2 class="section-title">Roadmap</h2>
+        <p class="section-desc">Built in the open — here's where Luminexa is headed.</p>
+      </div>
+
+      <div class="roadmap-grid">
+        <div class="roadmap-card is-done">
+          <span class="roadmap-tag">Q1 2021 — Shipped</span>
+          <h3>Genesis Launch</h3>
+          <p>Luminexa opens to a private beta of 200 hand-invited artists across 14 countries.</p>
+        </div>
+        <div class="roadmap-card is-done">
+          <span class="roadmap-tag">Q3 2022 — Shipped</span>
+          <h3>Open Marketplace</h3>
+          <p>Public creator applications go live; auction engine and royalty splits launch marketplace-wide.</p>
+        </div>
+        <div class="roadmap-card is-current">
+          <span class="roadmap-tag">Q3 2026 — In progress</span>
+          <h3>Multi-Chain Support</h3>
+          <p>Expanding beyond Ethereum to add Polygon and Solana minting for lower gas fees.</p>
+        </div>
+        <div class="roadmap-card">
+          <span class="roadmap-tag">Q1 2027 — Planned</span>
+          <h3>Luminexa Studio</h3>
+          <p>A built-in generative and audio-visual toolkit so creators can mint directly from the browser.</p>
+        </div>
+        <div class="roadmap-card">
+          <span class="roadmap-tag">Q3 2027 — Planned</span>
+          <h3>Collector DAO</h3>
+          <p>Top collectors vote on which curated drops get featured placement each month.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section apply" id="apply">
+    <div class="hero-glow hero-glow-magenta apply-glow" aria-hidden="true"></div>
+    <div class="container apply-grid">
+      <div class="apply-copy">
+        <p class="eyebrow">JOIN THE ROSTER</p>
+        <h2 class="section-title">Apply to Sell on Luminexa</h2>
+        <p class="section-desc">We review every application by hand — usually within 5 business days. Verified creators keep up to 92.5% of every primary sale and earn resale royalties on every trade after that.</p>
+        <ul class="apply-points">
+          <li>Free to apply, no listing fees for your first drop</li>
+          <li>Editorial support: featured placement for standout collections</li>
+          <li>Custom royalty rate up to 10% on every secondary sale</li>
+        </ul>
+      </div>
+
+      <form class="apply-form" id="applyForm" novalidate>
+        <div class="form-row">
+          <label for="fullName">Full name</label>
+          <input type="text" id="fullName" name="fullName" autocomplete="name" required minlength="2">
+          <span class="field-error" id="err-fullName"></span>
+        </div>
+
+        <div class="form-row">
+          <label for="email">Email address</label>
+          <input type="email" id="email" name="email" autocomplete="email" required>
+          <span class="field-error" id="err-email"></span>
+        </div>
+
+        <div class="form-row">
+          <label for="portfolio">Portfolio or social link</label>
+          <input type="url" id="portfolio" name="portfolio" placeholder="https://..." required>
+          <span class="field-error" id="err-portfolio"></span>
+        </div>
+
+        <div class="form-row">
+          <label for="category">Primary category</label>
+          <select id="category" name="category" required>
+            <option value="" disabled selected>Select a category</option>
+            <option value="art">Art</option>
+            <option value="photography">Photography</option>
+            <option value="music">Music</option>
+            <option value="3d">3D</option>
+          </select>
+          <span class="field-error" id="err-category"></span>
+        </div>
+
+        <div class="form-row">
+          <label for="about">Tell us about your work</label>
+          <textarea id="about" name="about" rows="4" required minlength="20" placeholder="Medium, style, links to prior drops..."></textarea>
+          <span class="field-error" id="err-about"></span>
+        </div>
+
+        <div class="form-row form-row-checkbox">
+          <input type="checkbox" id="agree" name="agree" required>
+          <label for="agree">I confirm all submitted work is original and I hold full rights to it</label>
+          <span class="field-error" id="err-agree"></span>
+        </div>
+
+        <button type="submit" class="btn btn-primary btn-block">Submit Application</button>
+
+        <div class="form-success" id="formSuccess" role="alert" hidden>
+          <strong>Application received.</strong> Thanks — our curation team will review your portfolio and reach out at the email you provided within 5 business days.
+        </div>
+      </form>
+    </div>
+  </section>
+
+  <section class="section faq" id="faq">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow">QUESTIONS</p>
+        <h2 class="section-title">Frequently Asked Questions</h2>
+      </div>
+
+      <div class="faq-list">
+        <details class="faq-item">
+          <summary>Is Luminexa a real crypto exchange? Can I actually buy or trade here?</summary>
+          <p>No — this site is a design demo. All wallet connections, bids, and purchases shown are simulated for demonstration purposes only. No real blockchain transactions, transfers of funds, or crypto assets occur anywhere on this site.</p>
+        </details>
+        <details class="faq-item">
+          <summary>What blockchains does Luminexa support?</summary>
+          <p>Today, Ethereum. Our roadmap includes Polygon and Solana support arriving in Q3 2026 to lower minting gas costs for creators.</p>
+        </details>
+        <details class="faq-item">
+          <summary>How does the authenticity guarantee work?</summary>
+          <p>Every submission goes through manual provenance review by our curation team before it's eligible to mint — checking prior publication history, reverse-image matches, and creator verification, so buyers know what they're bidding on is genuine.</p>
+        </details>
+        <details class="faq-item">
+          <summary>What fees does Luminexa charge?</summary>
+          <p>Your first drop is free to list. After that, Luminexa takes a 7.5% platform fee on primary sales; you keep the rest plus any resale royalty you set, up to 10%.</p>
+        </details>
+        <details class="faq-item">
+          <summary>How long does creator application review take?</summary>
+          <p>Most applications are reviewed within 5 business days. You'll hear from us by email either way — approved or with feedback on what to improve.</p>
+        </details>
+        <details class="faq-item">
+          <summary>Can I sell work in more than one category?</summary>
+          <p>Yes. Your application asks for a primary category for editorial placement, but once verified you can mint and list across Art, Photography, Music, and 3D.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section class="section contact" id="contact">
+    <div class="container contact-grid">
+      <div class="section-head contact-head">
+        <p class="eyebrow">GET IN TOUCH</p>
+        <h2 class="section-title">Contact &amp; Support</h2>
+        <p class="section-desc">Global, fully-remote team across 12 time zones. We aim to respond to every message within one business day.</p>
+      </div>
+
+      <div class="contact-cards">
+        <div class="contact-card">
+          <h3>General Support</h3>
+          <p><a href="mailto:support@luminexa.io">support@luminexa.io</a></p>
+          <p>Response time: under 24 hours</p>
+        </div>
+        <div class="contact-card">
+          <h3>Creator Relations</h3>
+          <p><a href="mailto:creators@luminexa.io">creators@luminexa.io</a></p>
+          <p>For application status &amp; royalty questions</p>
+        </div>
+        <div class="contact-card">
+          <h3>Press &amp; Partnerships</h3>
+          <p><a href="mailto:press@luminexa.io">press@luminexa.io</a></p>
+          <p>Media kits available on request</p>
+        </div>
+        <div class="contact-card">
+          <h3>Headquarters</h3>
+          <p>Fully remote — team based across 12 countries</p>
+          <p>Registered office: Lisbon, Portugal</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <div class="footer-brand">
+      <a href="#top" class="logo">
+        <span class="logo-mark" aria-hidden="true"></span>
+        <span class="logo-text">LUMINEXA</span>
+      </a>
+      <p>The curated marketplace for digital creators. Founded 2021.</p>
+    </div>
+
+    <div class="footer-links">
+      <div class="footer-col">
+        <h4>Marketplace</h4>
+        <a href="#drops">Trending drops</a>
+        <a href="#categories">Categories</a>
+        <a href="#how-it-works">How it works</a>
+      </div>
+      <div class="footer-col">
+        <h4>Creators</h4>
+        <a href="#apply">Apply to sell</a>
+        <a href="#roadmap">Roadmap</a>
+        <a href="#faq">FAQ</a>
+      </div>
+      <div class="footer-col">
+        <h4>Company</h4>
+        <a href="#contact">Contact</a>
+        <a href="#faq">Support</a>
+        <a href="#top">Back to top</a>
+      </div>
+    </div>
+  </div>
+  <div class="container footer-bottom">
+    <p>© 2026 Luminexa. All rights reserved. Fictional demo site — no real transactions occur.</p>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
