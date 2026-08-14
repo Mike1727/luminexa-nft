@@ -353,7 +353,18 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
   width: 100%;
   aspect-ratio: 4 / 3;
   position: relative;
+  overflow: hidden;
 }
+.artwork-gradient img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.4s ease;
+}
+.drop-card:hover .artwork-gradient img { transform: scale(1.06); }
 .artwork-gradient::after {
   content: "";
   position: absolute; inset: 0;
@@ -363,9 +374,11 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
 .artwork-1 { background: radial-gradient(circle at 30% 30%, #ff6fa8, transparent 60%), radial-gradient(circle at 75% 70%, #a020f0, transparent 55%), linear-gradient(135deg, #2b0b2e, #0e0614); }
 .artwork-2 { background: radial-gradient(circle at 70% 30%, #22d3ee, transparent 55%), radial-gradient(circle at 25% 75%, #0ea5c4, transparent 60%), linear-gradient(135deg, #061826, #020a12); }
 .artwork-3 { background: radial-gradient(circle at 50% 20%, #ff2a6d, transparent 50%), linear-gradient(160deg, #1a0410, #060207); }
+.artwork-3 img { object-position: 50% 20%; }
 .artwork-4 { background: radial-gradient(circle at 20% 60%, #22d3ee, transparent 50%), radial-gradient(circle at 80% 30%, #ff2a6d, transparent 50%), linear-gradient(135deg, #0a0a16, #05040a); }
 .artwork-5 { background: conic-gradient(from 120deg, #22d3ee, #a020f0, #ff2a6d, #22d3ee); opacity: 0.9; }
 .artwork-6 { background: radial-gradient(circle at 60% 80%, #ff8a3d, transparent 55%), radial-gradient(circle at 30% 20%, #e0219c, transparent 55%), linear-gradient(160deg, #1a0a08, #0a0508); }
+.artwork-6 img { object-position: 50% 15%; }
 
 .bid-meta { margin-bottom: 16px; }
 .bid-title { font-family: var(--font-heading); font-weight: 700; font-size: 1.15rem; color: var(--text); margin-bottom: 4px; }
